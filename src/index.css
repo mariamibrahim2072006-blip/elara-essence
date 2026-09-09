@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #1A1412;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+  }
+}

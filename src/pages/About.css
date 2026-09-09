@@ -1,0 +1,1207 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+.about-page {
+    --cream: #f5f0e8;
+    --paper: #eee5d8;
+    --sand: #d9c6ad;
+    --brown: #6b4d3c;
+    --dark-brown: #33251f;
+    --deep: #211914;
+    --gold: #b18b5d;
+    --gold-light: #d2b58c;
+    --ink: #28201c;
+    --muted: #756960;
+    --white: #fffaf3;
+
+    background: var(--cream);
+    color: var(--ink);
+    font-family: "DM Sans", sans-serif;
+    overflow: hidden;
+}
+
+.about-page *,
+.about-page *::before,
+.about-page *::after {
+    box-sizing: border-box;
+}
+
+.about-page a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.about-page button,
+.about-page input {
+    font: inherit;
+}
+
+.about-page button {
+    border: none;
+    background: none;
+}
+
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+
+.about-mobile-menu {
+    padding: 22px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: #fff;
+    border-top: 1px solid #eeeeee;
+}
+
+.about-mobile-menu a {
+    padding: 17px 0;
+
+    border-bottom: 1px solid #eeeeee;
+
+    color: #111;
+
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.about-label {
+    display: block;
+
+    color: var(--gold);
+
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+}
+
+.about-label.light {
+    color: var(--gold-light);
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.about-hero {
+    min-height: calc(100vh - 68px);
+
+    padding: 38px 5vw 35px;
+
+    display: flex;
+    flex-direction: column;
+
+    background:
+        radial-gradient(circle at 75% 45%,
+            rgba(210, 181, 140, 0.24),
+            transparent 30%),
+        var(--cream);
+}
+
+.about-hero-top {
+    display: flex;
+    justify-content: space-between;
+
+    color: var(--gold);
+
+    font-size: 8px;
+    letter-spacing: 0.22em;
+}
+
+.about-hero-content {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding-left: 8vw;
+}
+
+.about-hero-label {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    margin-bottom: 30px;
+
+    color: var(--muted);
+
+    font-size: 9px;
+    letter-spacing: 0.18em;
+}
+
+.about-hero-label div {
+    width: 70px;
+    height: 1px;
+
+    background: var(--gold);
+}
+
+.about-hero h1 {
+    margin: 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(85px, 13vw, 190px);
+    font-weight: 500;
+    line-height: 0.72;
+    letter-spacing: -0.06em;
+}
+
+.about-hero h1 em {
+    color: var(--brown);
+    font-weight: 400;
+}
+
+.about-hero-content>p {
+    max-width: 430px;
+
+    margin: 48px 0 0;
+
+    color: var(--muted);
+
+    font-size: 13px;
+    font-weight: 300;
+    line-height: 1.9;
+}
+
+.about-hero-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-top: 22px;
+
+    border-top: 1px solid rgba(40, 32, 28, 0.16);
+
+    color: var(--muted);
+
+    font-size: 8px;
+    letter-spacing: 0.2em;
+}
+
+.about-scroll-arrow {
+    width: 38px;
+    height: 38px;
+
+    display: grid;
+    place-items: center;
+
+    border: 1px solid rgba(40, 32, 28, 0.2);
+    border-radius: 50%;
+
+    color: var(--gold);
+
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   STORY
+========================================================= */
+
+.story-section {
+    min-height: 650px;
+
+    padding: 120px 8vw;
+
+    display: grid;
+    grid-template-columns: 100px 1fr 240px;
+    gap: 5vw;
+
+    align-items: start;
+
+    background: var(--paper);
+}
+
+.story-number {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 75px;
+    line-height: 1;
+
+    color: rgba(107, 77, 60, 0.22);
+}
+
+.story-main {
+    max-width: 720px;
+}
+
+.story-main h2 {
+    margin: 22px 0 50px;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(65px, 7vw, 105px);
+    font-weight: 500;
+    line-height: 0.8;
+    letter-spacing: -0.05em;
+}
+
+.story-main h2 em {
+    color: var(--brown);
+    font-weight: 400;
+}
+
+.story-copy {
+    max-width: 570px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.story-copy p {
+    margin: 0;
+
+    color: var(--muted);
+
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 1.9;
+}
+
+.story-side {
+    padding-top: 20px;
+}
+
+.story-line {
+    width: 100%;
+    height: 1px;
+
+    margin-bottom: 20px;
+
+    background: rgba(40, 32, 28, 0.2);
+}
+
+.story-side span {
+    color: var(--gold);
+
+    font-size: 8px;
+    line-height: 1.7;
+    letter-spacing: 0.16em;
+}
+
+
+/* =========================================================
+   PHILOSOPHY
+========================================================= */
+
+.philosophy-section {
+    min-height: 650px;
+
+    padding: 100px 8vw;
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at center,
+            rgba(177, 139, 93, 0.2),
+            transparent 38%),
+        var(--deep);
+
+    color: var(--white);
+
+    text-align: center;
+}
+
+.philosophy-bg-number {
+    position: absolute;
+    top: 20px;
+    right: 7vw;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 180px;
+    line-height: 1;
+
+    color: rgba(210, 181, 140, 0.06);
+}
+
+.philosophy-section h2 {
+    margin: 35px 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(48px, 6vw, 90px);
+    font-weight: 400;
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+}
+
+.philosophy-section h2 em {
+    color: var(--gold-light);
+}
+
+.philosophy-line {
+    width: 65px;
+    height: 1px;
+
+    margin-bottom: 22px;
+
+    background: var(--gold);
+}
+
+.philosophy-section p {
+    margin: 0;
+
+    color: rgba(255, 250, 243, 0.55);
+
+    font-size: 11px;
+    font-weight: 300;
+    letter-spacing: 0.08em;
+}
+
+
+/* =========================================================
+   VALUES
+========================================================= */
+
+.values-section {
+    padding: 125px 5vw;
+
+    background: var(--cream);
+}
+
+.values-heading {
+    margin-bottom: 65px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.values-heading h2 {
+    margin: 18px 0 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(58px, 6vw, 88px);
+    font-weight: 500;
+    line-height: 0.82;
+    letter-spacing: -0.04em;
+}
+
+.values-heading h2 em {
+    color: var(--brown);
+    font-weight: 400;
+}
+
+.values-heading>p {
+    margin: 0;
+
+    color: var(--muted);
+
+    font-size: 11px;
+    font-weight: 300;
+    line-height: 1.8;
+
+    text-align: right;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.value-card {
+    min-height: 440px;
+
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+
+    border: 1px solid rgba(40, 32, 28, 0.1);
+
+    background: var(--paper);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.value-card:nth-child(2) {
+    background: #e6d7c6;
+}
+
+.value-card:nth-child(3) {
+    background: #ded4c5;
+}
+
+.value-card:nth-child(4) {
+    background: #d3c0ac;
+}
+
+.value-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 25px 45px rgba(65, 46, 35, 0.1);
+}
+
+.value-number {
+    color: var(--gold);
+
+    font-size: 8px;
+    letter-spacing: 0.18em;
+}
+
+.value-symbol {
+    width: 55px;
+    height: 55px;
+
+    margin: 48px 0 25px;
+
+    display: grid;
+    place-items: center;
+
+    border: 1px solid rgba(177, 139, 93, 0.5);
+    border-radius: 50%;
+
+    color: var(--gold);
+
+    font-size: 18px;
+}
+
+.value-card h3 {
+    margin: 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 29px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+
+.value-card p {
+    margin: 16px 0 25px;
+
+    color: var(--muted);
+
+    font-size: 11px;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+.value-bottom {
+    margin-top: auto;
+
+    padding-top: 18px;
+
+    display: flex;
+    justify-content: space-between;
+
+    border-top: 1px solid rgba(40, 32, 28, 0.14);
+
+    color: var(--muted);
+
+    font-size: 7px;
+    letter-spacing: 0.15em;
+}
+
+
+/* =========================================================
+   MANIFESTO
+========================================================= */
+
+.manifesto-section {
+    min-height: 590px;
+
+    padding: 100px 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: #d8c6b1;
+
+    text-align: center;
+}
+
+.manifesto-small {
+    color: var(--gold);
+
+    font-size: 8px;
+    letter-spacing: 0.22em;
+}
+
+.manifesto-section blockquote {
+    margin: 35px 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(55px, 7vw, 100px);
+    font-weight: 400;
+    line-height: 0.82;
+    letter-spacing: -0.05em;
+}
+
+.manifesto-section blockquote em {
+    color: var(--brown);
+}
+
+.manifesto-author {
+    padding-top: 25px;
+
+    border-top: 1px solid rgba(40, 32, 28, 0.2);
+
+    color: var(--muted);
+
+    font-size: 8px;
+    letter-spacing: 0.2em;
+}
+
+
+/* =========================================================
+   RITUAL
+========================================================= */
+
+.ritual-section {
+    padding: 125px 5vw;
+
+    display: grid;
+    grid-template-columns: 0.75fr 1.25fr;
+    gap: 9vw;
+
+    background: var(--cream);
+}
+
+.ritual-intro h2 {
+    margin: 22px 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(55px, 6vw, 88px);
+    font-weight: 500;
+    line-height: 0.82;
+    letter-spacing: -0.04em;
+}
+
+.ritual-intro h2 em {
+    color: var(--brown);
+    font-weight: 400;
+}
+
+.ritual-intro>p {
+    max-width: 350px;
+
+    margin: 0;
+
+    color: var(--muted);
+
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+.ritual-list {
+    border-top: 1px solid rgba(40, 32, 28, 0.15);
+}
+
+.ritual-row {
+    min-height: 145px;
+
+    padding: 25px 0;
+
+    display: grid;
+    grid-template-columns: 50px 1fr 1.2fr 35px;
+    gap: 22px;
+
+    align-items: center;
+
+    border-bottom: 1px solid rgba(40, 32, 28, 0.15);
+
+    transition:
+        padding 0.3s ease,
+        background 0.3s ease;
+}
+
+.ritual-row:hover {
+    padding-left: 18px;
+    padding-right: 18px;
+
+    background: var(--paper);
+}
+
+.ritual-number {
+    color: var(--gold);
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 25px;
+}
+
+.ritual-row h3 {
+    margin: 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 27px;
+    font-weight: 600;
+}
+
+.ritual-row p {
+    margin: 0;
+
+    color: var(--muted);
+
+    font-size: 11px;
+    font-weight: 300;
+    line-height: 1.7;
+}
+
+.ritual-arrow {
+    width: 34px;
+    height: 34px;
+
+    display: grid;
+    place-items: center;
+
+    border: 1px solid rgba(40, 32, 28, 0.2);
+    border-radius: 50%;
+
+    color: var(--gold);
+}
+
+
+/* =========================================================
+   STATEMENT
+========================================================= */
+
+.statement-section {
+    min-height: 560px;
+
+    padding: 90px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(circle at center,
+            rgba(210, 181, 140, 0.16),
+            transparent 40%),
+        var(--dark-brown);
+
+    color: var(--white);
+
+    text-align: center;
+}
+
+.statement-section>span {
+    color: var(--gold-light);
+
+    font-size: 9px;
+    letter-spacing: 0.25em;
+}
+
+.statement-section h2 {
+    margin: 25px 0 20px;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(62px, 7vw, 105px);
+    font-weight: 400;
+    line-height: 0.8;
+    letter-spacing: -0.05em;
+}
+
+.statement-section h2 em {
+    color: var(--gold-light);
+}
+
+.statement-section p {
+    max-width: 430px;
+
+    margin: 15px 0 35px;
+
+    color: rgba(255, 250, 243, 0.6);
+
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+.statement-button {
+    min-width: 205px;
+
+    padding: 16px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border: 1px solid rgba(210, 181, 140, 0.55);
+
+    font-size: 9px;
+    letter-spacing: 0.15em;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.statement-button span {
+    color: var(--gold-light);
+
+    font-size: 15px;
+}
+
+.statement-button:hover {
+    background: var(--gold-light);
+    color: var(--dark-brown);
+}
+
+
+/* =========================================================
+   NEWSLETTER
+========================================================= */
+
+.about-newsletter {
+    padding: 80px 8vw;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+
+    background: var(--paper);
+}
+
+.newsletter-copy>span {
+    color: var(--gold);
+
+    font-size: 9px;
+    letter-spacing: 0.2em;
+}
+
+.newsletter-copy h3 {
+    margin: 15px 0 0;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 45px;
+    font-weight: 500;
+    line-height: 0.9;
+}
+
+.newsletter-copy h3 em {
+    color: var(--brown);
+}
+
+.newsletter-form {
+    width: min(100%, 480px);
+
+    display: flex;
+
+    border-bottom: 1px solid rgba(40, 32, 28, 0.35);
+}
+
+.newsletter-form input {
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 15px 0;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: var(--ink);
+
+    font-size: 10px;
+    letter-spacing: 0.12em;
+}
+
+.newsletter-form input::placeholder {
+    color: #8c8179;
+}
+
+.newsletter-form button {
+    padding: 15px 0 15px 20px;
+
+    cursor: pointer;
+
+    color: var(--brown);
+
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.13em;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.about-footer {
+    padding: 75px 5vw 45px;
+
+    display: grid;
+    grid-template-columns: 2fr repeat(4, 1fr);
+    gap: 40px;
+
+    background: var(--deep);
+    color: var(--white);
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-logo {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 45px;
+    letter-spacing: 0.15em;
+}
+
+.footer-brand p {
+    margin: 18px 0 30px;
+
+    color: rgba(255, 250, 243, 0.55);
+
+    font-size: 11px;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+.footer-brand small {
+    margin-top: auto;
+
+    color: rgba(255, 250, 243, 0.35);
+
+    font-size: 8px;
+    letter-spacing: 0.12em;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-column h4 {
+    margin: 0 0 10px;
+
+    color: var(--gold-light);
+
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+}
+
+.footer-column a {
+    width: fit-content;
+
+    color: rgba(255, 250, 243, 0.58);
+
+    font-size: 10px;
+    font-weight: 300;
+
+    transition: color 0.25s ease;
+}
+
+.footer-column a:hover {
+    color: var(--white);
+}
+
+.footer-legal {
+    margin-top: 25px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1050px) {
+
+    .about-hero-content {
+        padding-left: 2vw;
+    }
+
+    .story-section {
+        grid-template-columns: 70px 1fr;
+    }
+
+    .story-side {
+        display: none;
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ritual-section {
+        gap: 6vw;
+    }
+
+    .about-footer {
+        grid-template-columns: 1.5fr repeat(2, 1fr);
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 760px) {
+
+    .about-hero {
+        min-height: calc(100vh - 68px);
+
+        padding: 28px 22px 30px;
+    }
+
+    .about-hero-content {
+        padding-left: 0;
+    }
+
+    .about-hero h1 {
+        font-size: clamp(72px, 20vw, 120px);
+        line-height: 0.75;
+    }
+
+    .about-hero-content>p {
+        max-width: 340px;
+
+        margin-top: 35px;
+
+        font-size: 12px;
+    }
+
+
+    .story-section {
+        min-height: auto;
+
+        padding: 75px 22px;
+
+        display: block;
+    }
+
+    .story-number {
+        margin-bottom: 25px;
+
+        font-size: 55px;
+    }
+
+    .story-main h2 {
+        margin-bottom: 40px;
+
+        font-size: 62px;
+    }
+
+    .story-copy {
+        display: block;
+    }
+
+    .story-copy p+p {
+        margin-top: 25px;
+    }
+
+
+    .philosophy-section {
+        min-height: 520px;
+
+        padding: 75px 22px;
+    }
+
+    .philosophy-section h2 {
+        font-size: 48px;
+    }
+
+    .philosophy-bg-number {
+        font-size: 110px;
+    }
+
+
+    .values-section {
+        padding: 75px 22px;
+    }
+
+    .values-heading {
+        display: block;
+    }
+
+    .values-heading h2 {
+        font-size: 58px;
+    }
+
+    .values-heading>p {
+        margin-top: 25px;
+
+        text-align: left;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .value-card {
+        min-height: 390px;
+    }
+
+
+    .manifesto-section {
+        min-height: 500px;
+
+        padding: 70px 22px;
+    }
+
+    .manifesto-section blockquote {
+        font-size: 48px;
+    }
+
+
+    .ritual-section {
+        padding: 75px 22px;
+
+        display: block;
+    }
+
+    .ritual-intro h2 {
+        font-size: 58px;
+    }
+
+    .ritual-list {
+        margin-top: 55px;
+    }
+
+    .ritual-row {
+        min-height: auto;
+
+        padding: 25px 0;
+
+        grid-template-columns: 35px 1fr 30px;
+        gap: 15px;
+    }
+
+    .ritual-row h3 {
+        font-size: 22px;
+    }
+
+    .ritual-row p {
+        grid-column: 2 / 3;
+    }
+
+    .ritual-arrow {
+        grid-column: 3;
+        grid-row: 1 / 3;
+    }
+
+
+    .statement-section {
+        min-height: 500px;
+
+        padding: 70px 22px;
+    }
+
+    .statement-section h2 {
+        font-size: 62px;
+    }
+
+
+    .about-newsletter {
+        padding: 65px 22px;
+
+        display: block;
+    }
+
+    .newsletter-copy h3 {
+        font-size: 42px;
+    }
+
+    .newsletter-form {
+        margin-top: 40px;
+    }
+
+
+    .about-footer {
+        padding: 60px 22px 35px;
+
+        grid-template-columns: repeat(2, 1fr);
+        gap: 45px 25px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-logo {
+        font-size: 40px;
+    }
+
+    .footer-brand small {
+        margin-top: 10px;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+
+    .about-hero h1 {
+        font-size: 76px;
+    }
+
+    .story-main h2 {
+        font-size: 53px;
+    }
+
+    .philosophy-section h2 {
+        font-size: 42px;
+    }
+
+    .values-heading h2 {
+        font-size: 52px;
+    }
+
+    .manifesto-section blockquote {
+        font-size: 41px;
+    }
+
+    .ritual-intro h2 {
+        font-size: 51px;
+    }
+
+    .statement-section h2 {
+        font-size: 55px;
+    }
+
+    .about-footer {
+        grid-template-columns: 1fr;
+    }
+}
