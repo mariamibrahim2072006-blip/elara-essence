@@ -30,7 +30,7 @@ type ApiProduct = {
     fallback: string | null;
 };
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "/api";
 
 export default function ShopPage() {
     const [products, setProducts] = useState<Product[]>([]);
