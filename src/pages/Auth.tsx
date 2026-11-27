@@ -17,8 +17,8 @@ export const Auth: React.FC = () => {
         setLoading(true);
 
         const endpoint = isLogin
-            ? 'http://localhost:5000/api/auth/login'
-            : 'http://localhost:5000/api/auth/register';
+            ? '/api/auth/login'
+            : '/api/auth/register';
 
         try {
             const response = await fetch(endpoint, {
