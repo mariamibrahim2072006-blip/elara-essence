@@ -39,14 +39,23 @@ function HomeContent() {
         className="
           relative
           w-full
-          h-[calc(100vh-68px)]
+          h-auto
+          md:h-[calc(100vh-68px)]
           min-h-0
           overflow-hidden
           text-white
+          bg-[#1c1c1c]
         "
       >
+        <img
+          src="/cleaned-hero.jpg"
+          alt="ELARA candles"
+          className="block md:hidden w-full h-auto"
+        />
         <div
           className="
+            hidden
+            md:block
             absolute
             inset-0
             w-full
@@ -60,14 +69,14 @@ function HomeContent() {
           }}
         />
 
-        <div className="absolute inset-0 bg-black/20" />
+        <div className="hidden md:block absolute inset-0 bg-black/20" />
 
         <div
           className="
             relative
             z-10
             w-full
-            h-full
+            md:h-full
             flex
             items-center
             px-[25px]
@@ -77,10 +86,13 @@ function HomeContent() {
         >
           <div
             className="
-              absolute
-              left-[11.2%]
-              top-[27%]
-              w-[390px]
+              static
+              md:absolute
+              md:left-[11.2%]
+              md:top-[27%]
+              w-full
+              py-9
+              md:py-0
               md:w-[410px]
               lg:w-[440px]
             "
@@ -109,8 +121,10 @@ function HomeContent() {
                 mt-[27px]
                 max-w-[430px]
                 text-white/90
-                text-[11px]
+                text-[14px]
                 md:text-[12px]
+                [&>br]:hidden
+                md:[&>br]:block
                 leading-[1.55]
                 font-sans
                 font-normal
@@ -132,7 +146,7 @@ function HomeContent() {
                 m-0
                 mt-[10px]
                 text-white/75
-                text-[7px]
+                text-[10px]
                 md:text-[8px]
                 tracking-[0.08em]
                 uppercase
@@ -319,7 +333,7 @@ function HomeContent() {
               tracking-[0.08em]
             "
                 >
-                  â˜… â˜… â˜… â˜… â˜…
+                  ★ ★ ★ ★ ★
                 </div>
               </div>
             </article>
@@ -403,7 +417,7 @@ function HomeContent() {
               tracking-[0.08em]
             "
                 >
-                  â˜… â˜… â˜… â˜… â˜…
+                  ★ ★ ★ ★ ★
                 </div>
               </div>
             </article>
@@ -487,7 +501,7 @@ function HomeContent() {
               tracking-[0.08em]
             "
                 >
-                  â˜… â˜… â˜… â˜… â˜…
+                  ★ ★ ★ ★ ★
                 </div>
               </div>
             </article>
@@ -592,7 +606,7 @@ function HomeContent() {
               tracking-[0.08em]
             "
                 >
-                  â˜… â˜… â˜… â˜… â˜…
+                  ★ ★ ★ ★ ★
                 </div>
               </div>
             </article>
@@ -633,11 +647,11 @@ function HomeContent() {
         </div>
       </motion.section>
       {/* =====================================================
-    BRAND STORY SECTION â€” AFTER BEST SELLERS
+    BRAND STORY SECTION — AFTER BEST SELLERS
 ===================================================== */}
 
       {/* =====================================================
-    SECTION 3 â€” ELARA ESSENCE
+    SECTION 3 — ELARA ESSENCE
 ===================================================== */}
       <section
         id="essence"
@@ -742,8 +756,8 @@ function HomeContent() {
               </div>
 
               {/* =================================================
-            FOUR CANDLES â€” 2 Ã— 2
-            FULL IMAGE â€” NO CROPPING
+            FOUR CANDLES — 2 × 2
+            FULL IMAGE — NO CROPPING
         ================================================= */}
               <div
                 className="
@@ -891,7 +905,7 @@ function HomeContent() {
             </div>
 
             {/* =================================================
-          RIGHT SIDE â€” VIDEO
+          RIGHT SIDE — VIDEO
       ================================================= */}
             <div
               className="
@@ -976,10 +990,10 @@ function HomeContent() {
         </div>
       </section>
       {/* =====================================================
-    SECTION 4 â€” THE SCENT EDIT
+    SECTION 4 — THE SCENT EDIT
 ===================================================== */}
       {/* =====================================================
-    SECTION 4 â€” THE SCENT EDIT
+    SECTION 4 — THE SCENT EDIT
 ===================================================== */}
       <section
         id="ritual"
@@ -1076,7 +1090,7 @@ function HomeContent() {
       "
           >
             {/* =================================================
-          SCENT 1 â€” CANDLE 9
+          SCENT 1 — CANDLE 9
       ================================================= */}
 
             <article className="group text-center">
@@ -1124,7 +1138,7 @@ function HomeContent() {
             font-semibold
           "
               >
-                01 â€” WARM
+                01 — WARM
               </p>
 
               <h3
@@ -1152,12 +1166,12 @@ function HomeContent() {
             font-sans
           "
               >
-                Amber Â· Vanilla Â· Cedar
+                Amber · Vanilla · Cedar
               </p>
             </article>
 
             {/* =================================================
-          SCENT 2 â€” CANDLE 81
+          SCENT 2 — CANDLE 81
       ================================================= */}
 
             <article className="group text-center">
@@ -1205,7 +1219,7 @@ function HomeContent() {
             font-semibold
           "
               >
-                02 â€” WOODY
+                02 — WOODY
               </p>
 
               <h3
@@ -1233,12 +1247,12 @@ function HomeContent() {
             font-sans
           "
               >
-                Sandalwood Â· Fig Â· Musk
+                Sandalwood · Fig · Musk
               </p>
             </article>
 
             {/* =================================================
-          SCENT 3 â€” CANDLE 82
+          SCENT 3 — CANDLE 82
           CHANGE ONLY THE IMAGE NAME IF NEEDED
       ================================================= */}
 
@@ -1287,7 +1301,7 @@ function HomeContent() {
             font-semibold
           "
               >
-                03 â€” FRESH
+                03 — FRESH
               </p>
 
               <h3
@@ -1315,7 +1329,7 @@ function HomeContent() {
             font-sans
           "
               >
-                Rain Â· White Musk Â· Moss
+                Rain · White Musk · Moss
               </p>
             </article>
           </div>
@@ -1585,7 +1599,7 @@ function HomeContent() {
         </div>
       </section>
       {/* =====================================================
-    SECTION 5 â€” ELARA RITUAL
+    SECTION 5 — ELARA RITUAL
 ===================================================== */}
       <section
         id="ritual"
@@ -1619,7 +1633,7 @@ function HomeContent() {
       "
           >
             {/* =================================================
-          LEFT â€” IMAGE
+          LEFT — IMAGE
       ================================================= */}
             <div
               className="
@@ -1685,7 +1699,7 @@ function HomeContent() {
             </div>
 
             {/* =================================================
-          RIGHT â€” CONTENT
+          RIGHT — CONTENT
       ================================================= */}
             <div
               className="
@@ -1940,7 +1954,7 @@ function HomeContent() {
         </div>
       </section>
       {/* =====================================================
-    SECTION 6 â€” OUR STORY
+    SECTION 6 — OUR STORY
 ===================================================== */}
       <section
         id="story"
@@ -1974,7 +1988,7 @@ function HomeContent() {
       "
           >
             {/* =================================================
-          LEFT â€” STORY TEXT
+          LEFT — STORY TEXT
       ================================================= */}
             <div
               className="
@@ -2105,7 +2119,7 @@ function HomeContent() {
             </div>
 
             {/* =================================================
-          RIGHT â€” IMAGE
+          RIGHT — IMAGE
       ================================================= */}
             <div
               className="
@@ -2167,7 +2181,7 @@ function HomeContent() {
               drop-shadow-[0_1px_6px_rgba(0,0,0,0.4)]
             "
                 >
-                  ELARA â€” MADE BY HAND
+                  ELARA — MADE BY HAND
                 </p>
               </div>
             </div>
@@ -2175,7 +2189,7 @@ function HomeContent() {
         </div>
       </section>
       {/* =====================================================
-    SECTION 7 â€” CUSTOMER REVIEWS
+    SECTION 7 — CUSTOMER REVIEWS
 ===================================================== */}
       <section
         id="reviews"
@@ -2223,7 +2237,7 @@ function HomeContent() {
             text-[#756C63]
           "
               >
-                07 â€” WHAT THEY SAY
+                07 — WHAT THEY SAY
               </p>
 
               <span
@@ -2299,7 +2313,7 @@ function HomeContent() {
               mb-[20px]
             "
                 >
-                  â˜… â˜… â˜… â˜… â˜…
+                  ★ ★ ★ ★ ★
                 </div>
 
                 {/* REVIEW */}
@@ -2313,7 +2327,7 @@ function HomeContent() {
               text-[#4F4842]
             "
                 >
-                  â€œThe scent is beautiful and subtle. It makes my whole room
+                  “The scent is beautiful and subtle. It makes my whole room
                   feel warmer without being overwhelming.â€
                 </p>
               </div>
@@ -2381,7 +2395,7 @@ function HomeContent() {
               mb-[20px]
             "
                 >
-                  â˜… â˜… â˜… â˜… â˜…
+                  ★ ★ ★ ★ ★
                 </div>
 
                 {/* REVIEW */}
@@ -2395,7 +2409,7 @@ function HomeContent() {
               text-[#4F4842]
             "
                 >
-                  â€œI bought one as a gift and ended up ordering another for
+                  “I bought one as a gift and ended up ordering another for
                   myself. The design is simple, elegant, and feels so special.â€
                 </p>
               </div>
@@ -2463,7 +2477,7 @@ function HomeContent() {
               mb-[20px]
             "
                 >
-                  â˜… â˜… â˜… â˜… â˜…
+                  ★ ★ ★ ★ ★
                 </div>
 
                 {/* REVIEW */}
@@ -2477,7 +2491,7 @@ function HomeContent() {
               text-[#4F4842]
             "
                 >
-                  â€œElara has completely changed the mood of my evening
+                  “Elara has completely changed the mood of my evening
                   routine. The candle looks gorgeous even when it is not lit.â€
                 </p>
               </div>
@@ -2560,7 +2574,7 @@ function HomeContent() {
         </div>
       </section>
       {/* =====================================================
-    SECTION 8 â€” STAY IN THE LIGHT
+    SECTION 8 — STAY IN THE LIGHT
 ===================================================== */}
       <section
         id="newsletter"
@@ -2756,7 +2770,7 @@ function HomeContent() {
       </section>
 
       {/* =====================================================
-    FOOTER â€” ELARA
+    FOOTER — ELARA
 ===================================================== */}
       <footer
         className="
@@ -3034,7 +3048,7 @@ function HomeContent() {
           text-[#88827A]
         "
             >
-              Â© 2026 ELARA. ALL RIGHTS RESERVED.
+              © 2026 ELARA. ALL RIGHTS RESERVED.
             </p>
 
             {/* CENTER */}
@@ -3065,7 +3079,7 @@ function HomeContent() {
           duration-300
         "
             >
-              BACK TO TOP â†‘
+              BACK TO TOP ↑
             </a>
           </div>
         </div>
