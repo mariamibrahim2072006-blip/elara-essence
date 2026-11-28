@@ -131,13 +131,13 @@ function HomeContent() {
               "
             >
               Spark memories or energy. Ignite emotions or relaxation.
-              <br />
+              {" "}<br className="hidden md:block" />
               Illuminate inspiration or concentration. Like a bespoke
-              <br />
+              {" "}<br className="hidden md:block" />
               perfume, our custom hand-poured candles tap into your
-              <br />
+              {" "}<br className="hidden md:block" />
               unique recollections and aspirations to express a
-              <br />
+              {" "}<br className="hidden md:block" />
               signature story.
             </p>
 
