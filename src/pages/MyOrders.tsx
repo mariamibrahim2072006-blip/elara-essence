@@ -12,6 +12,7 @@ import {
     CheckCircle2,
 } from "lucide-react";
 import Navbar from "../components/Navbar";
+import { apiFetch, getToken } from "../lib/api";
 
 // قائمة المنتجات لمعرفة تفاصيل المنتجات الموجودة جوه الطلب بالـ ID
 const allProducts = [
@@ -37,18 +38,28 @@ export default function MyOrders() {
     const [cartCount, setCartCount] = useState(0);
 
     useEffect(() => {
-        // قراءة الطلبات من الـ localStorage
-        const savedOrders = localStorage.getItem('elara_orders');
-        if (savedOrders) {
-            setOrders(JSON.parse(savedOrders));
+        if (!getToken()) {
+            navigate('/auth');
+            return;
         }
+        apiFetch('/orders')
+            .then(async (res) => {
+                if (res.status === 401) {
+                    localStorage.removeItem('token');
+                    navigate('/auth');
+                    return;
+                }
+                const data = await res.json();
+                setOrders(Array.isArray(data.orders) ? data.orders : []);
+            })
+            .catch(() => setOrders([]));
 
         const savedWishlist = localStorage.getItem('elara_wishlist');
         if (savedWishlist) setWishlistCount(JSON.parse(savedWishlist).length);
 
         const savedCart = localStorage.getItem('elara_cart');
         if (savedCart) setCartCount(JSON.parse(savedCart).length);
-    }, []);
+    }, [navigate]);
 
     return (
         <main className="min-h-screen bg-[#F7F4EF] text-[#171311] flex flex-col justify-between">
@@ -89,9 +100,9 @@ export default function MyOrders() {
                                     <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-6 border-b border-[#E3DDD3] gap-4">
                                         <div>
                                             <span className="text-[10px] tracking-[0.2em] uppercase text-[#8C7A5B] font-semibold block mb-1">
-                                                Order ID: {order.id}
+                                                Order #{order.id}
                                             </span>
-                                            <span className="text-xs text-[#59534E]">Placed on {order.date}</span>
+                                            <span className="text-xs text-[#59534E]">Placed on {new Date(order.createdAt).toLocaleDateString('en-GB')}</span>
                                         </div>
                                         <div className="flex items-center gap-2 bg-[#F7F4EF] px-4 py-2 rounded-full w-fit">
                                             <Clock className="w-4 h-4 text-[#8C7A5B]" />
@@ -103,23 +114,21 @@ export default function MyOrders() {
 
                                     {/* تفاصيل المنتجات جوه الطلب */}
                                     <div className="py-6 flex flex-col gap-4 divide-y divide-gray-100">
-                                        {order.items.map((itemId: number) => {
-                                            const product = allProducts.find(p => p.id === itemId);
-                                            if (!product) return null;
-
+                                        {order.items.map((it: any) => {
+                                            const product = allProducts.find(p => p.name === it.name);
                                             return (
-                                                <div key={itemId} className="pt-4 first:pt-0 flex items-center justify-between gap-4">
+                                                <div key={it.id} className="pt-4 first:pt-0 flex items-center justify-between gap-4">
                                                     <div className="flex items-center gap-4">
                                                         <div className="w-16 h-16 rounded-xl overflow-hidden bg-[#EFEAE2] shrink-0 border border-[#E3DDD3]">
-                                                            <img src={product.image} alt={product.name} className="w-full h-full object-cover" />
+                                                            {product && <img src={product.image} alt={it.name} className="w-full h-full object-cover" />}
                                                         </div>
                                                         <div>
-                                                            <h3 className="font-serif text-base text-[#1A1917]">{product.name}</h3>
-                                                            <span className="text-xs text-[#59534E] mt-0.5 block">ELARA Fragrance Candle</span>
+                                                            <h3 className="font-serif text-base text-[#1A1917]">{it.name}</h3>
+                                                            <span className="text-xs text-[#59534E] mt-0.5 block">ELARA Fragrance Candle x {it.quantity}</span>
                                                         </div>
                                                     </div>
                                                     <span className="text-sm font-medium text-[#1A1917]">
-                                                        {product.price.toLocaleString("en-EG")} EGP
+                                                        {(Number(it.price) * it.quantity).toLocaleString("en-EG")} EGP
                                                     </span>
                                                 </div>
                                             );
@@ -129,7 +138,7 @@ export default function MyOrders() {
                                     <div className="pt-6 border-t border-[#E3DDD3] flex items-center justify-between">
                                         <span className="text-xs uppercase tracking-wider text-[#59534E]">Total Amount</span>
                                         <span className="font-serif text-xl font-medium text-[#1A1917]">
-                                            {order.total.toLocaleString("en-EG")} EGP
+                                            {Number(order.total).toLocaleString("en-EG")} EGP
                                         </span>
                                     </div>
                                 </div>
