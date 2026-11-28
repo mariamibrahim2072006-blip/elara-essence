@@ -10,6 +10,8 @@ import Checkout from './pages/Checkout';
 import Wishlist from './pages/Wishlist';
 import Cart from "./pages/Cart";
 import MyOrders from "./pages/MyOrders";
+import CheckoutSuccess from "./pages/CheckoutSuccess";
+import CheckoutCancel from "./pages/CheckoutCancel";
 import { motion } from "framer-motion";
 import { Auth } from './pages/Auth';
 
@@ -3233,6 +3235,8 @@ function App() {
       <Route path="/contact" element={<Contact />} />
       <Route path="/product/:id" element={<ProductDetails />} />
       <Route path="/checkout" element={<Checkout />} />
+      <Route path="/checkout/success" element={<CheckoutSuccess />} />
+      <Route path="/checkout/cancel" element={<CheckoutCancel />} />
       <Route path="/wishlist" element={<Wishlist />} />
       <Route path="/cart" element={<Cart />} />
       <Route path="/my-orders" element={<MyOrders />} />
